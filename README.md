@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="CampaignHQ banner" width="100%"></p>
+
 # CampaignHQ — Marketing Campaign Management & Analytics Platform
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) ![Express](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![Auth](https://img.shields.io/badge/Auth-JWT%20%2B%20Roles-orange) ![Tests](https://img.shields.io/badge/Tests-Node%20Test%20Runner-339933?logo=nodedotjs&logoColor=white)
@@ -5,6 +7,11 @@
 A full-stack platform for planning, tracking and analysing paid marketing campaigns across channels (Meta, Google, TikTok, LinkedIn, Email). Teams organise work in **workspaces**, log daily performance, import results from CSV, and get KPIs (CTR, CPC, CPM, CPA, ROAS, ROI) plus rule-based **insights** that flag wasted spend and scaling opportunities automatically.
 
 Built with **React 19 + Vite** on the frontend and **Node.js (Express) + SQLite** on the backend, with JWT auth, role-based workspace membership and a full audit activity log.
+
+
+## Why I built this
+
+My marketing work taught me that campaign numbers usually live in five different tabs. CampaignHQ puts them in one place and flags wasted spend by itself.
 
 ## ✨ Features
 
@@ -127,5 +134,10 @@ MIT
 
 ---
 
+**More of my work:** [Orbixedge CRM](https://orbixedge.com/products/crm) · [ShopEase](https://github.com/devrajraisal/react-ecommerce-platform) · [JobTrail](https://github.com/devrajraisal/job-application-tracker) · [CampaignHQ](https://github.com/devrajraisal/campaignhq) · [TaskFlow](https://github.com/devrajraisal/kanban-task-manager) · [WeatherNow](https://github.com/devrajraisal/weather-dashboard-react)
+
+---
+
 **Built by [Devraj Raisal](https://devrajraisal.dev)** — Frontend Developer & React Specialist
 [LinkedIn](https://www.linkedin.com/in/devraj-raisal-208b53288) · [GitHub](https://github.com/devrajraisal) · [Portfolio](https://devrajraisal.dev)
+
