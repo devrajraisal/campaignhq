@@ -3,6 +3,7 @@
 # CampaignHQ — Marketing Campaign Management & Analytics Platform
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) ![Express](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![Auth](https://img.shields.io/badge/Auth-JWT%20%2B%20Roles-orange) ![Tests](https://img.shields.io/badge/Tests-Node%20Test%20Runner-339933?logo=nodedotjs&logoColor=white)
+[![CI](https://github.com/devrajraisal/campaignhq/actions/workflows/ci.yml/badge.svg)](https://github.com/devrajraisal/campaignhq/actions/workflows/ci.yml)
 
 A full-stack platform for planning, tracking and analysing paid marketing campaigns across channels (Meta, Google, TikTok, LinkedIn, Email). Teams organise work in **workspaces**, log daily performance, import results from CSV, and get KPIs (CTR, CPC, CPM, CPA, ROAS, ROI) plus rule-based **insights** that flag wasted spend and scaling opportunities automatically.
 
